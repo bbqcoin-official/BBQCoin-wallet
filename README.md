@@ -38,7 +38,7 @@ Next to holding BQC, the wallet includes a built-in swap with four pairs: BQC to
 
 The first launch loads block headers for about two to four minutes on a normal broadband connection. After that, your balance, transaction history and swap orders appear in the same window, and the header cache stays on disk for later starts.
 
-## Everyday tasks, with the guide for each one
+## Everyday tasks, with the guide for each one.
 
 - **Download and install the wallet.** The download guide lists the three installer files and shows how to match each one to your system, then sends you to the platform steps for Windows, macOS or Linux.
 - **Set up a wallet for the first time.** Follow the guide to create a new wallet, write down the 12 words in order and test the backup before you add BQC.
